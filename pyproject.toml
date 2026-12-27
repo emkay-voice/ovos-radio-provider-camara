@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-radio-provider-camara"
+version = "0.1.0a1"
+description = "Rádio Câmara for ovos-skill-radio: the radio of Brazil's Chamber of Deputies with its week of programmes. Off until you have read its terms and turn it on."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "radio", "radio guide", "radio camara", "parliament", "brazil", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "ovos-skill-radio>=0.1.0a7",
+    "tzdata",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-radio-provider-camara"
+Issues = "https://github.com/emkay-voice/ovos-radio-provider-camara/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-camara/main/icon.png"
+
+[project.entry-points."ovos.radio.provider"]
+camara = "ovos_radio_provider_camara:CamaraProvider"
+
+[tool.setuptools]
+packages = ["ovos_radio_provider_camara"]
+
+[tool.setuptools.package-dir]
+ovos_radio_provider_camara = ""
+
+[tool.setuptools.package-data]
+ovos_radio_provider_camara = ["*.json", "*.png", "*.svg"]
