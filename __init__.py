@@ -72,4 +72,4 @@ class CamaraProvider(RadioProvider):
                         "https://www.camara.leg.br/radio")]
 
     def programmes(self, start, end, stations):
-        return {"camara": week(read_week(self.get(GUIDE)), start, end)}
+        return {"camara": week(read_week(self.get(GUIDE)), start, end + 86400)}        # a day more: what is on once a week is always there

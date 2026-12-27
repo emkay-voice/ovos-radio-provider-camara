@@ -24,7 +24,7 @@ def test_a_week():
     p.get = lambda address: page()
     start = at("America/Sao_Paulo", 2027, 1, 3)        # a Sunday
     told = p.programmes(start, start + 7 * 86400, ["camara"])["camara"]
-    assert len(told) == 14 and (told[0].title, told[0].start, told[0].end) == ("Notícia e Música", start, start + 12 * 3600)
+    assert len(told) == 16 and (told[0].title, told[0].start, told[0].end) == ("Notícia e Música", start, start + 12 * 3600)
     assert (told[1].title, told[1].end) == ("Samba & mais domingo", start + 86400) and told[3].title == "Samba & mais segunda_feira"
 
 

@@ -13,7 +13,7 @@ This is an alpha. It is not made or approved by the Chamber of Deputies.
 
 ## How to use it
 
-Install it, and turn it on in the control panel under *Music → Radio → Providers*.
+Install it, and turn it on in the control panel under *Library → Radio → Providers*.
 
 The page holds a plain week, so a session that runs over isn't known.
 
