@@ -33,6 +33,19 @@ def test_a_page_with_a_day_missing_is_no_answer():
         read_week(page(DAYS[:-1]))
 
 
+def test_a_recording():
+    pages = {"https://www.camara.leg.br/radio/programas": '<a href="https://www.camara.leg.br/radio/164-a-voz-do-brasil" class="x">\n A Voz do Brasil </a>'
+             '<a href="https://www.camara.leg.br/radio/394-kalimba"><img></a><a href="https://www.camara.leg.br/radio/394-kalimba">Kalimba</a>',
+             "https://www.camara.leg.br/radio/podcasts/164-a-voz-do-brasil":
+             '<item><title><![CDATA[Ontem]]></title><pubDate>Mon, 28 Dec 2026 01:00:00 GMT</pubDate><enclosure url="https://x.example/1.mp3" length="0"/></item>'
+             '<item><title><![CDATA[Hoje & amanhã]]></title><pubDate>Mon, 28 Dec 2026 15:25:00 GMT</pubDate><enclosure url="https://x.example/2.mp3" length="0"/></item>'}
+    p = CamaraProvider()
+    p.get = pages.__getitem__
+    new, old = p.recordings("a voz do brasil", "pt-BR")
+    assert (new.title, new.url, str(new.day), str(old.day)) == ("Hoje & amanhã", "https://x.example/2.mp3", "2026-12-28", "2026-12-27")
+    assert p.recordings("genstart", "da-DK") == []
+
+
 def test_it_is_off_until_its_terms_are_read():
     assert sorted(CamaraProvider.terms) == LANGS and all("camara.leg.br" in t for t in CamaraProvider.terms.values())
 

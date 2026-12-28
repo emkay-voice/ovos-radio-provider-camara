@@ -2,7 +2,7 @@
 
 The radio of Brazil's Chamber of Deputies for
 [ovos-media-provider-radio](https://github.com/emkay-voice/ovos-media-provider-radio): Brazilian music, reports and the
-Chamber's sessions, with the programmes of the week. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
+Chamber's sessions, with the programmes of the week, and recordings of them. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
 To ask what is on, install [ovos-skill-radio](https://github.com/emkay-voice/ovos-skill-radio) too: the station plays without it.
 
@@ -13,6 +13,7 @@ This is an alpha. It is not made or approved by the Chamber of Deputies.
 - "O que está passando na Rádio Câmara?"
 - "What is on Rádio Câmara?", "when is Samba da Minha Terra on the radio?"
 - "Play Rádio Câmara"
+- "Play the latest episode of A Voz do Brasil", "play Kalimba from yesterday"
 
 ## How to use it
 
@@ -28,6 +29,7 @@ public domain and free to reproduce when *Câmara dos Deputados* is named as the
 The provider is off until you have read that and turned it on. It
 
 - reads one page with the whole week, at most once a day,
+- reads the list of programmes and the programme's own podcast feed when you ask for a recording,
 - keeps the programmes on your device, for your own use,
 - passes nothing on, and puts nothing on the net again.
 
