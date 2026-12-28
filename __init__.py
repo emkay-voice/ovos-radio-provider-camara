@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""Rádio Câmara for ovos-skill-radio: the radio of Brazil's Chamber of Deputies, with its programmes for the week.
+"""Rádio Câmara for ovos-media-provider-radio: the radio of Brazil's Chamber of Deputies, with its programmes for the week.
 
 The Chamber says that what is on its site is in the public domain and free to use when "Câmara dos Deputados" is named as the
 source, which the station's sender does here. Off until the user has read that (`terms`).
@@ -24,7 +24,7 @@ import re
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from ovos_skill_radio.provider import Programme, RadioProvider, Station, fetch
+from ovos_media_provider_radio.provider import Programme, RadioProvider, Station, fetch
 
 GUIDE = "https://www.camara.leg.br/radio/programacao"
 STREAM = "https://stream3.camara.leg.br/radiocamara1t64"        # as on camara.leg.br/radio
