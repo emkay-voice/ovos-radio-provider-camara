@@ -1,0 +1,20 @@
+{
+ "skill_id": "ovos-radio-provider-camara.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-radio-provider-camara",
+ "package_name": "ovos-radio-provider-camara",
+ "pip_spec": "ovos-radio-provider-camara",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Rádio Câmara",
+ "description": "Das Radio der brasilianischen Abgeordnetenkammer, mit den Programmen.",
+ "examples": [
+  "spiele Rádio Câmara",
+  "was läuft auf Rádio Câmara"
+ ],
+ "tags": [
+  "emkay",
+  "radio",
+  "radio guide"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-camara/main/icon.png"
+}
